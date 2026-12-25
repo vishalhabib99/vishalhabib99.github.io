@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vishalhabib99.github.io/mcp-doctor/sitemap.xml
